@@ -306,7 +306,7 @@ const Kubernetes = () => {
           <li>
             <h3 className="step-title">Install TiDB Operator</h3>
             <CodeSnippet lang="shell">{`kubectl apply -f https://raw.githubusercontent.com/pingcap/tidb-operator/{tidb-operator version}/manifests/crd.yaml
-helm repo add pingcap https://charts.pingcap.org/
+helm repo add pingcap https://charts.pingcap.com/
 helm install tidb-operator pingcap/tidb-operator --version {​tidb-operator version}
 `}</CodeSnippet>
           </li>
